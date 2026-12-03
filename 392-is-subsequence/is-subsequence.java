@@ -1,7 +1,7 @@
 class Solution {
     public boolean isSubsequence(String s, String t) {
         int s1=s.length();
-       int t1=t.length();
+        int t1=t.length();
         int a=0;
        
         int b=0;
@@ -12,10 +12,7 @@ class Solution {
             }
             b++;
         }
-        if(a==s1)
-          return true;
-
-        return false;
+       return a==s1;
 
         
     }
